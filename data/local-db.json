@@ -1,0 +1,386 @@
+{
+  "admins": [
+    {
+      "id": "admin-local",
+      "email": "melhadiya10@gmail.com",
+      "password_hash": "$2b$10$Vwb2GQmuw3mbZNLso6CKuuD7CmOrP/9CFaSN9bMkgQ.eFXCKC5irW",
+      "updated_at": "2026-10-30T20:12:33.070Z"
+    }
+  ],
+  "password_resets": [
+    {
+      "id": "d429db65-445e-455a-bed5-c1717b812584",
+      "created_at": "2026-11-03T07:53:44.699Z",
+      "admin_id": "admin-local",
+      "token": "8c610fbab75f614e326d7d048fe05b32e18d1bbbd7ecab0c3c16733194403946",
+      "expires_at": "2026-11-03T08:23:44.691Z"
+    },
+    {
+      "id": "b37f5057-d915-4954-b313-fa3fd9c38062",
+      "created_at": "2026-11-03T08:42:00.679Z",
+      "admin_id": "admin-local",
+      "token": "2457f04a93d83a989c7096c423ccdf25e58927e1560bf7f1007130c4f2c3a072",
+      "expires_at": "2026-11-03T09:12:00.671Z"
+    },
+    {
+      "id": "0d7fa222-fe65-470e-bb30-56c3b25a768b",
+      "created_at": "2026-11-03T08:59:02.650Z",
+      "admin_id": "admin-local",
+      "token": "223b55e7fd8bcc9dafee1bab2ae304a0d30eb6e97ce929d957db58401ffaf09a",
+      "expires_at": "2026-11-03T09:29:02.647Z"
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "11111111-1111-4111-8111-111111111111",
+      "name": "Addis Burger House",
+      "owner": "Demo Owner",
+      "email": "owner@menunova.local",
+      "phone": "+251911000000",
+      "address": "Bole, Addis Ababa",
+      "password": "$2b$10$pyn2EeRDA8Y3raDwv2g2d.eCbl5hhMbj0Ud/.yX54fYypB1zgzoZa",
+      "pin": "1234",
+      "is_premium": true,
+      "service_mode": "waiter",
+      "status": "active",
+      "created_at": "2026-10-30T20:12:33.070Z",
+      "updated_at": "2026-10-30T20:12:33.070Z"
+    },
+    {
+      "id": "32bfd95c-aef3-43ed-b9e6-f97f349fd873",
+      "created_at": "2026-11-01T07:08:11.353Z",
+      "name": "mm",
+      "owner": "mm",
+      "email": "mnmmmn@bsnnd",
+      "phone": "087654321",
+      "address": "harar",
+      "password": "$2b$10$V79pO4P79lBgdck8LRGa3uB6VisJcAuLxlGUdGYCpNYWw/AP4/a8a",
+      "is_premium": false,
+      "service_mode": "waiter",
+      "status": "active"
+    },
+    {
+      "id": "26324b9e-bd31-4b1e-800f-33930283c21d",
+      "created_at": "2026-11-01T15:25:18.690Z",
+      "name": "mk",
+      "owner": "kl",
+      "email": "melhadiya10@gmail.com",
+      "phone": "098999090",
+      "address": "harar",
+      "password": "$2b$10$pDOuGAglx8Hi6ym5t4w8rutuADE.hee0CUhgBw4ETaQVYhyvi5STO",
+      "is_premium": false,
+      "service_mode": "waiter",
+      "status": "active"
+    },
+    {
+      "id": "caa5d0a4-3ea2-412d-b0fd-8a3d875616d3",
+      "created_at": "2026-11-01T15:26:32.872Z",
+      "name": "ll",
+      "owner": "oo",
+      "email": "melhadiya10@gmail.com",
+      "phone": "0987654367",
+      "address": "harar",
+      "password": "$2b$10$RObN.SjaXmyWAZAxe60bSekq//YudXn03waRVuscAqPMehqu0ikuC",
+      "is_premium": false,
+      "service_mode": "waiter",
+      "status": "active"
+    },
+    {
+      "id": "ad0a2390-a3d1-48e7-bea9-76f64a7f126e",
+      "created_at": "2026-11-03T07:52:43.943Z",
+      "name": "tt",
+      "owner": "jk",
+      "email": "melhadiya10@gmail.com",
+      "phone": "0987678999",
+      "address": "harar",
+      "password": "$2b$10$SPMfkcKFtqvfYG6RklfrLuTwjxr1EYz/sDNUmi5R2/wRQv6x21EoC",
+      "is_premium": false,
+      "service_mode": "self_service",
+      "status": "active"
+    }
+  ],
+  "menus": [
+    {
+      "restaurant_id": "11111111-1111-4111-8111-111111111111",
+      "foods": [
+        {
+          "id": "food-burger",
+          "name": "Cheese Burger",
+          "price": 350,
+          "description": "Beef patty with cheese",
+          "category": "Mains"
+        },
+        {
+          "id": "food-juice",
+          "name": "Fresh Mango Juice",
+          "price": 90,
+          "description": "Freshly squeezed mango",
+          "category": "Drinks"
+        }
+      ],
+      "updated_at": "2026-10-30T20:12:33.070Z"
+    },
+    {
+      "id": "3a03b76c-d3f8-4ee6-8444-248604adec1e",
+      "restaurant_id": "caa5d0a4-3ea2-412d-b0fd-8a3d875616d3",
+      "foods": [
+        {
+          "id": 1793691983708.3794,
+          "name": "m",
+          "price": 9,
+          "description": "mm",
+          "category": "burgur",
+          "image": "",
+          "modifiers": []
+        },
+        {
+          "id": 1793692132682,
+          "name": "mmmm",
+          "price": 909,
+          "category": "pizza",
+          "description": "",
+          "image": ""
+        }
+      ],
+      "updated_at": "2026-11-03T07:48:56.066Z"
+    }
+  ],
+  "orders_new": [
+    {
+      "id": "6a287e8d-83b7-406f-aaca-20e0d22ea6f0",
+      "created_at": "2026-11-01T07:03:06.427Z",
+      "restaurant_id": "11111111-1111-4111-8111-111111111111",
+      "order_data": {
+        "items": [
+          {
+            "id": "food-burger",
+            "name": "Cheese Burger",
+            "description": "Beef patty with cheese",
+            "category": "Mains",
+            "image": "",
+            "unitPrice": 350,
+            "price": 350,
+            "quantity": 1,
+            "qty": 1,
+            "lineTotal": 350
+          }
+        ],
+        "total": 350,
+        "status": "pending",
+        "table": "1",
+        "subtotal": 350,
+        "serviceMode": "waiter",
+        "id": "6a287e8d-83b7-406f-aaca-20e0d22ea6f0"
+      },
+      "updated_at": "2026-11-01T07:03:06.427Z"
+    },
+    {
+      "id": "bcff9772-1637-45bc-9020-35eab915de5d",
+      "created_at": "2026-11-03T07:46:36.136Z",
+      "restaurant_id": "caa5d0a4-3ea2-412d-b0fd-8a3d875616d3",
+      "order_data": {
+        "items": [
+          {
+            "id": 1793691983708.3794,
+            "name": "m",
+            "description": "mm",
+            "category": "burgur",
+            "image": "",
+            "unitPrice": 9,
+            "price": 9,
+            "quantity": 1,
+            "qty": 1,
+            "lineTotal": 9
+          }
+        ],
+        "total": 9,
+        "status": "accepted",
+        "table": "1",
+        "subtotal": 9,
+        "serviceMode": "waiter",
+        "id": "bcff9772-1637-45bc-9020-35eab915de5d"
+      },
+      "updated_at": "2026-11-03T07:46:55.948Z"
+    }
+  ],
+  "reset_requests": [],
+  "reviews": [
+    {
+      "id": 1788281011665,
+      "rating": 5,
+      "message": "m",
+      "author": "Customer",
+      "table": null,
+      "restaurantId": "1786455310114",
+      "timestamp": "2026-09-01T16:43:31.665Z"
+    },
+    {
+      "id": "0067456c-adc7-4520-8545-122fec8cc548",
+      "created_at": "2026-10-30T20:16:10.054Z",
+      "restaurantId": "11111111-1111-4111-8111-111111111111",
+      "rating": 5,
+      "message": "restaurant-check",
+      "comment": "restaurant-check",
+      "serviceMode": "waiter",
+      "orderId": null,
+      "timestamp": "2026-10-30T20:16:10.053Z"
+    },
+    {
+      "id": "c7451cfc-e143-4196-b77c-d9aac4ea9c84",
+      "created_at": "2026-10-31T14:24:37.720Z",
+      "restaurantId": "11111111-1111-4111-8111-111111111111",
+      "rating": 1,
+      "message": "",
+      "comment": "",
+      "serviceMode": "waiter",
+      "orderId": null,
+      "timestamp": "2026-10-31T14:24:37.716Z"
+    },
+    {
+      "id": "559510f4-e208-461c-bc28-bc8fec23773a",
+      "created_at": "2026-11-01T07:03:41.585Z",
+      "restaurantId": "11111111-1111-4111-8111-111111111111",
+      "rating": 1,
+      "message": "",
+      "comment": "",
+      "serviceMode": "waiter",
+      "orderId": null,
+      "timestamp": "2026-11-01T07:03:41.582Z"
+    },
+    {
+      "id": "a51662bd-6fcb-43ff-8ac8-ce319352144b",
+      "created_at": "2026-11-03T07:11:06.076Z",
+      "restaurantId": "caa5d0a4-3ea2-412d-b0fd-8a3d875616d3",
+      "rating": 2,
+      "message": "m",
+      "comment": "m",
+      "serviceMode": "waiter",
+      "orderId": null,
+      "timestamp": "2026-11-03T07:11:06.075Z"
+    }
+  ],
+  "tables": [
+    {
+      "id": 1793402380133,
+      "name": "Table 1",
+      "status": "Available",
+      "capacity": 4,
+      "restaurant_id": "306c2989-ea39-4d52-b853-4b7dc657fb57",
+      "updated_at": "2026-10-30T23:19:40.145Z"
+    },
+    {
+      "id": 1793456579037,
+      "name": "Table 1",
+      "status": "Available",
+      "capacity": 4,
+      "restaurant_id": "11111111-1111-4111-8111-111111111111",
+      "updated_at": "2026-10-31T14:22:59.075Z"
+    },
+    {
+      "id": 1793456793835,
+      "name": "Table 1",
+      "status": "Available",
+      "capacity": 4,
+      "restaurant_id": "306c2989-ea39-4d52-b853-4b7dc657fb57",
+      "updated_at": "2026-10-31T14:26:33.840Z"
+    },
+    {
+      "id": 1793456800580,
+      "name": "Table 1",
+      "status": "Available",
+      "capacity": 4,
+      "restaurant_id": "306c2989-ea39-4d52-b853-4b7dc657fb57",
+      "updated_at": "2026-10-31T14:26:40.591Z"
+    },
+    {
+      "id": "1e9ceaf9-103f-44db-aa80-f51fa33d15a2",
+      "created_at": "2026-11-03T07:10:48.639Z",
+      "restaurant_id": "caa5d0a4-3ea2-412d-b0fd-8a3d875616d3",
+      "table_number": 1,
+      "name": "Table 1",
+      "capacity": 4,
+      "status": "Available",
+      "updated_at": "2026-11-03T07:10:48.639Z"
+    },
+    {
+      "id": "86426020-c103-46e2-838a-dc2c83404522",
+      "created_at": "2026-11-03T07:44:07.457Z",
+      "restaurant_id": "caa5d0a4-3ea2-412d-b0fd-8a3d875616d3",
+      "table_number": 2,
+      "name": "Table 2",
+      "capacity": 4,
+      "status": "Available",
+      "updated_at": "2026-11-03T07:44:07.457Z"
+    },
+    {
+      "id": "0242eb17-1e1b-4117-87da-a6cb328ac559",
+      "created_at": "2026-11-03T07:51:11.318Z",
+      "restaurant_id": "32bfd95c-aef3-43ed-b9e6-f97f349fd873",
+      "table_number": 1,
+      "name": "Table 1",
+      "capacity": 4,
+      "status": "Available",
+      "updated_at": "2026-11-03T07:51:11.318Z"
+    }
+  ],
+  "staff": [
+    {
+      "id": "6d3c5f77-3f8c-451d-87c3-3724da946610",
+      "member": {
+        "id": "EMP-1793689910080",
+        "name": "hana",
+        "role": "Waiter",
+        "dailyRate": 34,
+        "monthlySalary": 1020,
+        "phone": "",
+        "pin": "",
+        "status": "Active",
+        "joinDate": "2026-11-03",
+        "createdAt": "2026-11-03T07:11:50.080Z"
+      },
+      "restaurant_id": "caa5d0a4-3ea2-412d-b0fd-8a3d875616d3",
+      "created_at": "2026-11-03T07:11:50.111Z",
+      "updated_at": "2026-11-03T07:11:50.111Z"
+    },
+    {
+      "id": "d0581b3e-3598-4b47-ba16-c54672c7ef46",
+      "member": {
+        "id": "EMP-1793690999194",
+        "name": "hana",
+        "role": "Waiter",
+        "dailyRate": 45,
+        "monthlySalary": 1350,
+        "phone": "",
+        "pin": "",
+        "status": "Active",
+        "joinDate": "2026-11-03",
+        "createdAt": "2026-11-03T07:29:59.194Z"
+      },
+      "restaurant_id": "caa5d0a4-3ea2-412d-b0fd-8a3d875616d3",
+      "created_at": "2026-11-03T07:29:59.220Z",
+      "updated_at": "2026-11-03T07:29:59.220Z"
+    }
+  ],
+  "kitchen": [],
+  "inventory": [],
+  "campaigns": [],
+  "waiter_calls": [
+    {
+      "id": "085127b6-28fa-4395-b5ed-4ae0ac328674",
+      "created_at": "2026-11-03T07:46:38.528Z",
+      "restaurant_id": "caa5d0a4-3ea2-412d-b0fd-8a3d875616d3",
+      "table_number": "1",
+      "message": "Customer at table 1 needs assistance.",
+      "status": "assigned"
+    },
+    {
+      "id": "9e1dc8b7-6351-4180-9640-be062df5e770",
+      "created_at": "2026-11-03T07:46:42.570Z",
+      "restaurant_id": "caa5d0a4-3ea2-412d-b0fd-8a3d875616d3",
+      "table_number": "1",
+      "message": "Customer at table 1 needs assistance.",
+      "status": "assigned"
+    }
+  ],
+  "attendance_records": []
+}
