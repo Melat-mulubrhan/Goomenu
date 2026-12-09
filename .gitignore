@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+node_modules/
+server/.env
+data/
+dist/
+reviews.json
+*.pem
+*.key
+*.p12
